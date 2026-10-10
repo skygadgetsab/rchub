@@ -1,0 +1,21 @@
+Bill Of Materials (BOM)
+=======================
+
+Raspberry Pi 5             | https://www.raspberrypi.com/products/raspberry-pi-5/
+OR
+Raspberry Pi 4B            | https://www.raspberrypi.com/products/raspberry-pi-4-model-b/
+OR
+Raspberry Pi 3B+           | https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/
+OR
+Raspberry Pi 3B            | https://www.raspberrypi.com/products/raspberry-pi-3-model-b/
+
+Waveshare 1.44" LCD HAT    | https://www.waveshare.com/1.44inch-lcd-hat.htm
+MicroSD Card (A1 or A2)    | https://www.kingston.com/en/memory-cards/canvas-select-plus-microsd-card-sdcs3
+
+3.5mm AUX Jack Socket      | https://www.amazon.se/dp/B0BGQ5X9X8/             | PPM output
+Audo Cable with 3.5mm Jack | https://www.amazon.se/dp/B088CZLHGL/             | Any good quality mono or stereo audio cable will do
+
+8 M2x6 Bolts               |
+8 M2 Brass Inserts         | https://cnckitchen.store/collections/threaded-inserts | For 3D printed parts
+
+3D printed case, see STL folder and ASSEMBLY.txt

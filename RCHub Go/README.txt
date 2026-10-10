@@ -1,9 +1,9 @@
-# RCHub Do-It-Yourself Guide (Geekworm X306 UPS Shield)
+# RCHub Go Do-It-Yourself Guide (Geekworm X306 UPS Shield)
 
-This guide shall help you assemble your very own RCHub based on Geekworm X306 UPS Shield.
+This guide shall help you assemble your very own RCHub Go (based on Geekworm X306 UPS Shield).
 
-Start with BOM.txt, it contains list of all parts you need to build an exact copy of the fully assembled RCHub available on our shop.
-You don't have to make an exact copy, though. The RCHub firmware shall run on any modern Raspberry Pi (3, 3B, 4, Zero 2W).
+Start with BOM.txt, it contains list of all parts you need to build an exact copy of the fully assembled RCHub Go available on our shop.
+You don't have to make an exact copy, though. The RCHub firmware shall run on any modern Raspberry Pi (3B, 3B+, 4, 5, Zero 2W).
 The only requrement is Waveshare 1.44inch LCD Display Hat -- you need it to see runtime state of RCHub and be able to configure it.
 We also recommend you use A1 or A2 rated microSD card.
 
@@ -14,7 +14,7 @@ WIRING.pdf and ASSEMBLY.txt shall help you assemble RCHub and install firmware o
 
 Consult USER_MANUAL.pdf to learn how to use RCHub.
 
-By default, RChub starts in DEMO mode (limited to 4 output channels), and need to be activated to unlock all 16 output channels.
+By default, RCHub starts in DEMO mode (limited to 4 output channels), and need to be activated to unlock all 16 output channels.
 Please, read DEMO.txt and contact us, so we can help you unlock your device.
 
 Good luck, have fun printing and assembling your very own RCHub! 
@@ -27,7 +27,7 @@ Share your success and ask questions on our Facebook group https://www.facebook.
 ----------------------------
 
 Do not feel like DIY after all?
-Order fully assembled, unlocked and tested RCHub directly from our webshops: https://skygadgets.shop/ or https://skygadgets.etsy.com/
+Order fully assembled, unlocked and tested RCHub directly from our webshops: https://skygadgets.shop/
 
 ## Contacts
 ----------------------------
@@ -37,4 +37,4 @@ And/or join our Facebook group.
 
 Contact and support: ysoldak@gmail.com
 Facebook group: https://www.facebook.com/groups/242161055041994
-Webshops: https://skygadgets.shop/ or https://skygadgets.etsy.com/
+Webshop: https://skygadgets.shop/

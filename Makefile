@@ -1,4 +1,4 @@
-FOLDER ?= build/RCHub_DIY_X306
+FOLDER ?= build/RCHub_DIY
 
 .PHONY: package
 
@@ -8,17 +8,10 @@ package:
 
 	mkdir -p $(FOLDER)
 	
-	cp -r X306/STL  $(FOLDER)/
-	cp X306/*.txt   $(FOLDER)/
-	cp X306/*.pdf   $(FOLDER)/
-
-	cp -r "RCHub X"/STL  $(FOLDER)/
-	cp "RCHub X"/*.txt   $(FOLDER)/
-
-	cp DEMO.txt 	     $(FOLDER)/
-	cp FEATURES.pdf    $(FOLDER)/
-	cp USER_MANUAL.pdf $(FOLDER)/
+	cp -r "RCHub Go" $(FOLDER)/
+	cp -r "RCHub X"  $(FOLDER)/
+	cp DEMO.txt      $(FOLDER)/
 	
 	find "$(FOLDER)" -name ".DS_Store" -print0 | xargs -0 rm 
 
-	(cd $(FOLDER) && zip -r ../RCHub-DIY-X306-$(shell date +%y%m%d).zip .)
+	(cd $(FOLDER) && zip -r ../RCHub-DIY-$(shell date +%y%m%d).zip .)
