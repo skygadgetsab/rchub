@@ -11,7 +11,7 @@ Micro USB Adapter          | https://www.amazon.se/dp/B0CCJC1VV9/             | 
 3.5mm Jack Socket          | https://www.amazon.se/dp/B0BGQ5X9X8/             | PPM output
 USB-C 90deg Adapter        | https://www.amazon.se/dp/B09C8JP8HK/             | Charging or powering w/o battery
 Switch 6 Pin 2 Pos DPDT    | https://www.amazon.se/dp/B0DY5VBQFJ/             | Physically cuts off battery
-Audo Cable with 3.5mm Jack | https://www.amazon.se/dp/B088CZLHGL/             | Any good quality mono or stereo audio cable will do
+Audio Cable with 3.5mm Jack | https://www.amazon.se/dp/B088CZLHGL/             | Any good quality mono or stereo audio cable will do
 
 4xM2.5x12 & 6xM2x6 Bolts    |
 8xM2.5 & 6xM2 Brass Inserts | https://cnckitchen.store/collections/threaded-inserts | For 3D printed parts

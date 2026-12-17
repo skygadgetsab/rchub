@@ -12,7 +12,7 @@ Material: PLA, PETG or ABS
 Please calibrate your printer to ensure dimensional accuracy before printing.  
 Properly calibrated printer also helps you avoid most of post-processing.
 
-Print all parts in STL folder. You'll need 4 (four) pieces of Display Standoff 8mm.  
+Print all parts in STL folder. You'll need 4 (four) pieces of Display Standoff 9mm.  
 
 
 Hardware
@@ -43,7 +43,7 @@ Now it is safe to power off.
 
 See USER_MANUAL.pdf for further instructions.
 
-An alternative to the RCHub SD Card Image is to run freely avaialble RCHub binary on any manually configured Raspberry Pi.
+An alternative to the RCHub SD Card Image is to run freely available RCHub binary on any manually configured Raspberry Pi.
 Download the binary from GitHub here: https://github.com/skygadgetsab/rchub
 
 

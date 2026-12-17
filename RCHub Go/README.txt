@@ -4,7 +4,7 @@ This guide shall help you assemble your very own RCHub Go (based on Geekworm X30
 
 Start with BOM.txt, it contains list of all parts you need to build an exact copy of the fully assembled RCHub Go available on our shop.
 You don't have to make an exact copy, though. The RCHub firmware shall run on any modern Raspberry Pi (3B, 3B+, 4, 5, Zero 2W).
-The only requrement is Waveshare 1.44inch LCD Display Hat -- you need it to see runtime state of RCHub and be able to configure it.
+The only requirement is Waveshare 1.44inch LCD Display Hat -- you need it to see runtime state of RCHub and be able to configure it.
 We also recommend you use A1 or A2 rated microSD card.
 
 3D printed enclosure (see STL folder) is optimized for X306 UPS Shield, USB adapters, 3.5mm Audio Socket and a main switch, all listed in BOM.txt
@@ -18,7 +18,7 @@ By default, RCHub starts in DEMO mode (limited to 4 output channels), and need t
 Please, read DEMO.txt and contact us, so we can help you unlock your device.
 
 Good luck, have fun printing and assembling your very own RCHub! 
-Enjoy flying or driving your RC model with an USB controller.
+Enjoy flying or driving your RC model with a USB controller.
 
 Share your success and ask questions on our Facebook group https://www.facebook.com/groups/242161055041994
 
@@ -27,7 +27,7 @@ Share your success and ask questions on our Facebook group https://www.facebook.
 ----------------------------
 
 Do not feel like DIY after all?
-Order fully assembled, unlocked and tested RCHub directly from our webshops: https://skygadgets.shop/
+Order fully assembled, unlocked and tested RCHub directly from our webshop: https://skygadgets.shop/
 
 ## Contacts
 ----------------------------

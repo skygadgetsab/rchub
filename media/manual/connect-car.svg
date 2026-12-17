@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" font-family="'PT Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="880" height="410" fill="#fff"/>
+<g transform="translate(95,90) scale(1.0)"><g>
+  <circle cx="0" cy="-6" r="42" fill="none" stroke="#333" stroke-width="12"/>
+  <circle cx="0" cy="-6" r="12" fill="#333"/>
+  <rect x="-42" y="-10" width="84" height="9" fill="#333"/>
+  <rect x="-5" y="-6" width="10" height="42" fill="#333"/>
+  <rect x="-4" y="-50" width="8" height="10" fill="#e87818"/>
+  <rect x="-30" y="42" width="60" height="12" rx="4" fill="#333"/></g></g><text x="95" y="172" font-size="21" font-weight="700" fill="#222" text-anchor="middle">Steering wheel</text><g transform="translate(95,290) scale(1.0)"><g fill="#333">
+  <rect x="-58" y="22" width="116" height="16" rx="6"/>
+  <g transform="translate(-34,0) rotate(-12)"><rect x="-12" y="-36" width="24" height="56" rx="5"/></g>
+  <g transform="translate(0,0) rotate(-12)"><rect x="-12" y="-36" width="24" height="56" rx="5"/></g>
+  <g transform="translate(34,0) rotate(-12)"><rect x="-12" y="-36" width="24" height="56" rx="5"/></g></g></g><text x="95" y="352" font-size="21" font-weight="700" fill="#222" text-anchor="middle">Pedals</text><rect x="260" y="122" width="140" height="176" rx="18" fill="#fff3e8" stroke="#e87818" stroke-width="2"/><g transform="translate(330,196) scale(1.0)"><g>
+  <rect x="-38" y="-60" width="76" height="118" rx="8" fill="#e87818"/>
+  <g fill="#c4600c"><rect x="-17" y="-53" width="9" height="10" rx="2"/><rect x="-4" y="-53" width="9" height="10" rx="2"/><rect x="9" y="-53" width="9" height="10" rx="2"/></g>
+  <rect x="-24" y="-36" width="48" height="44" rx="2" fill="#111"/>
+  <g fill="#e87818"><rect x="-20" y="-28" width="20" height="3"/><rect x="-2" y="-22" width="16" height="3"/><rect x="-14" y="-16" width="14" height="3"/><rect x="-2" y="-10" width="10" height="3"/></g>
+  <circle cx="0" cy="34" r="7" fill="#333"/></g></g><text x="330" y="286" font-size="21" font-weight="700" fill="#222" text-anchor="middle">RCHub</text><g transform="translate(570,206) scale(1.0)"><g fill="#333">
+  <rect x="-3" y="-66" width="6" height="30" rx="3"/>
+  <rect x="-55" y="-40" width="110" height="80" rx="14"/>
+  <circle cx="-27" cy="0" r="17" fill="#666"/><circle cx="27" cy="0" r="17" fill="#666"/>
+  <circle cx="-27" cy="0" r="5" fill="#ccc"/><circle cx="27" cy="0" r="5" fill="#ccc"/>
+  <rect x="-14" y="-32" width="28" height="12" rx="2" fill="#5b8fd6"/></g></g><text x="570" y="282" font-size="21" font-weight="700" fill="#222" text-anchor="middle">Radio</text><text x="570" y="305" font-size="17" fill="#666" text-anchor="middle">Trainer mode: Master</text><g transform="translate(770,204) scale(1.0)"><g>
+  <path d="M-62,12 L-62,-6 L-44,-10 L-22,-30 L24,-30 L42,-10 L62,-6 L62,12 z" fill="#333"/>
+  <path d="M-16,-25 L-2,-25 L-2,-12 L-31,-12 z M4,-25 L20,-25 L33,-12 L4,-12 z" fill="#9ab"/>
+  <circle cx="-36" cy="14" r="16" fill="#111"/><circle cx="-36" cy="14" r="6" fill="#aaa"/>
+  <circle cx="38" cy="14" r="16" fill="#111"/><circle cx="38" cy="14" r="6" fill="#aaa"/></g></g><text x="770" y="282" font-size="21" font-weight="700" fill="#222" text-anchor="middle">RC car</text><path d="M150,105 L252,170" fill="none" stroke="#555" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/><text x="201" y="126" font-size="17" fill="#444" text-anchor="middle">USB</text><path d="M150,282 L252,232" fill="none" stroke="#555" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/><text x="201" y="281" font-size="17" fill="#444" text-anchor="middle">USB</text><path d="M408,200 L506,200" fill="none" stroke="#555" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/><text x="457" y="172" font-size="17" fill="#444" text-anchor="middle">AUX cable</text><text x="457" y="192" font-size="17" fill="#444" text-anchor="middle">→ trainer port</text><circle cx="570" cy="140" r="5" fill="#555"/><path d="M579.0,129.3 A14,14 0 0 1 582.1,147.0" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path d="M586.1,120.8 A25,25 0 0 1 591.7,152.5" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path d="M593.1,112.4 A36,36 0 0 1 601.2,158.0" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><text x="614" y="138" font-size="17" fill="#444" text-anchor="start">2.4 GHz or</text><text x="614" y="158" font-size="17" fill="#444" text-anchor="start">900 MHz link</text><text x="330" y="350" font-size="17" fill="#666" text-anchor="middle">RCHub Go: connect both through a USB hub</text><text x="330" y="372" font-size="17" fill="#666" text-anchor="middle">RCHub X: connect directly</text>
+</svg>

@@ -1,6 +1,16 @@
 FOLDER ?= build/RCHub_DIY
 
-.PHONY: package
+.PHONY: package docs manual features
+
+docs:
+	python3 tools/docs_pdf.py
+
+manual:
+	python3 tools/docs_pdf.py USER_MANUAL
+
+features:
+	python3 tools/docs_pdf.py FEATURES
+
 
 package:
 	rm -rf $(FOLDER)

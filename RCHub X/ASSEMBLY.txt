@@ -12,7 +12,8 @@ Material: PLA, PETG or ABS
 Please calibrate your printer to ensure dimensional accuracy before printing.  
 Properly calibrated printer also helps you avoid most of post-processing.
 
-Print all parts in STL folder. You'll need 4 (four) pieces of Display Standoff 8mm.  
+Print Bottom, Front, Spacer Front, Joystick Hat, Top Higher and Top Lower parts,
+plus the Back and Spacer Back for your Raspberry Pi model, see README.txt.
 
 
 Hardware
@@ -22,7 +23,7 @@ For successful assembly, you need all hardware parts listed in the Bill of Mater
 
 Source them or analogs at your favourite shop; Amazon usually has them all.
 
-Wiring is the same as in case of RCHub Go, just much less parts: only 1.44 inch display and 3.5mm AUX socket is required.
+For the wiring, see WIRING.pdf. It is the same as for RCHub Go, with far fewer parts: only the 1.44 inch display and the 3.5mm AUX socket are required.
 
 
 Firmware
@@ -43,7 +44,7 @@ Now it is safe to power off.
 
 See USER_MANUAL.pdf for further instructions.
 
-An alternative to the RCHub SD Card Image is to run freely avaialble RCHub binary on any manually configured Raspberry Pi.
+An alternative to the RCHub SD Card Image is to run freely available RCHub binary on any manually configured Raspberry Pi.
 Download the binary from GitHub here: https://github.com/skygadgetsab/rchub
 
 

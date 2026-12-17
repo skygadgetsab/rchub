@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="590" viewBox="0 0 880 590" font-family="'PT Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="880" height="590" fill="#fff"/>
+<g transform="translate(570,96) scale(1.0)"><g>
+  <path d="M-66,4 L58,4 L70,-8 L66,12 C60,24 50,28 40,28 L-52,28 C-60,28 -64,18 -66,4 z" fill="#333"/>
+  <path d="M-34,4 L-24,-22 L16,-22 L36,4 z" fill="#333"/>
+  <path d="M-20,-16 L-14,-2 L8,-2 L-2,-16 z" fill="#9ab"/><path d="M4,-16 L14,-2 L28,-2 L14,-16 z" fill="#9ab"/>
+  <rect x="-62" y="10" width="124" height="5" fill="#e87818"/>
+  <rect x="-4" y="-40" width="4" height="20" fill="#333"/></g></g><text x="570" y="160" font-size="21" font-weight="700" fill="#222" text-anchor="middle">RC boat</text><g transform="translate(95,330) scale(1.0)"><g>
+  <path d="M-36,-30 L36,-30 C56,-30 62,-14 66,8 C70,30 62,44 50,44 C40,44 34,32 26,24 L-26,24 C-34,32 -40,44 -50,44 C-62,44 -70,30 -66,8 C-62,-14 -56,-30 -36,-30 z" fill="#333"/>
+  <rect x="-48" y="-12" width="22" height="7" rx="2" fill="#888"/><rect x="-40.5" y="-19.5" width="7" height="22" rx="2" fill="#888"/>
+  <circle cx="38" cy="-17" r="5" fill="#e8c33a"/><circle cx="38" cy="-1" r="5" fill="#5bb04f"/><circle cx="30" cy="-9" r="5" fill="#3b78d8"/><circle cx="46" cy="-9" r="5" fill="#d9453a"/>
+  <circle cx="-16" cy="10" r="10" fill="#666"/><circle cx="16" cy="10" r="10" fill="#666"/>
+  <circle cx="-16" cy="10" r="4" fill="#999"/><circle cx="16" cy="10" r="4" fill="#999"/></g></g><text x="95" y="412" font-size="21" font-weight="700" fill="#222" text-anchor="middle">Gamepad</text><rect x="260" y="252" width="140" height="176" rx="18" fill="#fff3e8" stroke="#e87818" stroke-width="2"/><g transform="translate(330,326) scale(1.0)"><g>
+  <rect x="-38" y="-60" width="76" height="118" rx="8" fill="#e87818"/>
+  <g fill="#c4600c"><rect x="-17" y="-53" width="9" height="10" rx="2"/><rect x="-4" y="-53" width="9" height="10" rx="2"/><rect x="9" y="-53" width="9" height="10" rx="2"/></g>
+  <rect x="-24" y="-36" width="48" height="44" rx="2" fill="#111"/>
+  <g fill="#e87818"><rect x="-20" y="-28" width="20" height="3"/><rect x="-2" y="-22" width="16" height="3"/><rect x="-14" y="-16" width="14" height="3"/><rect x="-2" y="-10" width="10" height="3"/></g>
+  <circle cx="0" cy="34" r="7" fill="#333"/></g></g><text x="330" y="416" font-size="21" font-weight="700" fill="#222" text-anchor="middle">RCHub</text><g transform="translate(570,336) scale(1.0)"><g fill="#333">
+  <rect x="-3" y="-66" width="6" height="30" rx="3"/>
+  <rect x="-55" y="-40" width="110" height="80" rx="14"/>
+  <circle cx="-27" cy="0" r="17" fill="#666"/><circle cx="27" cy="0" r="17" fill="#666"/>
+  <circle cx="-27" cy="0" r="5" fill="#ccc"/><circle cx="27" cy="0" r="5" fill="#ccc"/>
+  <rect x="-14" y="-32" width="28" height="12" rx="2" fill="#5b8fd6"/></g></g><text x="570" y="412" font-size="21" font-weight="700" fill="#222" text-anchor="middle">Radio</text><text x="570" y="435" font-size="17" fill="#666" text-anchor="middle">Trainer mode: Master</text><path d="M170,330 L252,330" fill="none" stroke="#555" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/><text x="211" y="318" font-size="17" fill="#444" text-anchor="middle">USB</text><path d="M408,330 L506,330" fill="none" stroke="#555" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)"/><text x="457" y="302" font-size="17" fill="#444" text-anchor="middle">AUX cable</text><text x="457" y="322" font-size="17" fill="#444" text-anchor="middle">→ trainer port</text><circle cx="570" cy="268" r="5" fill="#555"/><path d="M561.0,257.3 A14,14 0 0 1 579.0,257.3" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path d="M553.9,248.8 A25,25 0 0 1 586.1,248.8" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><path d="M546.9,240.4 A36,36 0 0 1 593.1,240.4" fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/><text x="614" y="236" font-size="17" fill="#444" text-anchor="start">2.4 GHz or</text><text x="614" y="256" font-size="17" fill="#444" text-anchor="start">900 MHz link</text>
+</svg>
